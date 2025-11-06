@@ -1,0 +1,14 @@
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\bin\Debug\net8.0\Herhalingsoefening.exe
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\bin\Debug\net8.0\Herhalingsoefening.deps.json
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\bin\Debug\net8.0\Herhalingsoefening.runtimeconfig.json
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\bin\Debug\net8.0\Herhalingsoefening.dll
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\bin\Debug\net8.0\Herhalingsoefening.pdb
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.AssemblyInfoInputs.cache
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.AssemblyInfo.cs
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.csproj.CoreCompileInputs.cache
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.dll
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\refint\Herhalingsoefening.dll
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.pdb
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\Herhalingsoefening.genruntimeconfig.cache
+C:\Users\msmdm\OneDrive\Belgeler\GRPRO\2 - C#-Essentials\HerhalingsOefening\Herhalingsoefening\Herhalingsoefening\obj\Debug\net8.0\ref\Herhalingsoefening.dll
